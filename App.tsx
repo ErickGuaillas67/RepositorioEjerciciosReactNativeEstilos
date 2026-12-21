@@ -3,20 +3,33 @@ import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 export default function App() {
   return (
     <View style={styles.caja}>
-      <View style={styles.tarjeta}>
-        <Text style={styles.perfilTitulo}>MI PERFIL</Text>
-        <Text style={styles.dato}>Nombre: Erick Guaillas</Text>
-        <Text style={styles.dato}>Curso: Segundo BGU</Text>
-        <Text style={styles.dato}>Especialidad: Desarrollo de Software</Text>
-      </View>
-
       <Text style={styles.texto}>Presiona el botón para recibir un saludo</Text>
-
       <View style={styles.botonCaja}>
         <Button
           title="SALUDAR"
           color="#9d174d"
           onPress={() => Alert.alert('Hola', 'Bienvenido a mi aplicación')}
+        />
+      </View>
+
+      <View style={styles.tarjeta}>
+        <Text style={styles.titulo}>EDUAPP</Text>
+        <Text style={styles.subtitulo}>Menú Principal</Text>
+
+        <Button
+          title="Mis cursos"
+          color="#9d174d"
+          onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+        />
+        <Button
+          title="Mis Tareas"
+          color="#9d174d"
+          onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+        />
+        <Button
+          title="Perfil"
+          color="#9d174d"
+          onPress={() => Alert.alert('Perfil', 'Aquí estará tu Perfil')}
         />
       </View>
     </View>
@@ -32,6 +45,16 @@ const styles = StyleSheet.create({
     padding: 20,
     gap: 14,
   },
+  texto: {
+    fontSize: 15,
+    color: '#fbcfe8',
+    textAlign: 'center',
+  },
+  botonCaja: {
+    width: '100%',
+    maxWidth: 320,
+    marginBottom: 10,
+  },
   tarjeta: {
     width: '100%',
     maxWidth: 320,
@@ -40,27 +63,18 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     borderWidth: 1,
     borderColor: '#9d174d',
-    gap: 6,
+    gap: 10,
   },
-  perfilTitulo: {
-    fontSize: 18,
+  titulo: {
+    fontSize: 24,
     fontWeight: 'bold',
     color: '#fff1f2',
     textAlign: 'center',
-    marginBottom: 6,
   },
-  dato: {
-    fontSize: 15,
+  subtitulo: {
+    fontSize: 16,
     color: '#fce7f3',
-  },
-  texto: {
-    fontSize: 15,
-    color: '#fbcfe8',
     textAlign: 'center',
-    marginTop: 6,
-  },
-  botonCaja: {
-    width: '100%',
-    maxWidth: 320,
+    marginBottom: 6,
   },
 });
