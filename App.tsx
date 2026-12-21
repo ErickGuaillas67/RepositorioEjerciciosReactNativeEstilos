@@ -4,27 +4,6 @@ export default function App() {
   return (
     <View style={styles.caja}>
       <View style={styles.tarjeta}>
-        <Text style={styles.titulo}>EDUAPP</Text>
-        <Text style={styles.subtitulo}>Menú Principal</Text>
-
-        <Button
-          title="Mis cursos"
-          color="#9d174d"
-          onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
-        />
-        <Button
-          title="Mis Tareas"
-          color="#9d174d"
-          onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
-        />
-        <Button
-          title="Perfil"
-          color="#9d174d"
-          onPress={() => Alert.alert('Perfil', 'Aquí estará tu Perfil')}
-        />
-      </View>
-
-      <View style={styles.tarjeta}>
         <Text style={styles.titulo}>UETS</Text>
         <Text style={styles.subtitulo}>Bienvenido a la web de la UETS</Text>
 
@@ -44,6 +23,31 @@ export default function App() {
           onPress={() => Alert.alert('Contacto', 'Teléfono: 067996954')}
         />
       </View>
+
+      <View style={styles.tarjeta}>
+        <Text style={styles.titulo}>Mi agenda</Text>
+        <Text style={styles.subtitulo}>Erick Guaillas</Text>
+
+        <Button
+          title="Clases"
+          color="#9d174d"
+          onPress={() =>
+            Alert.alert('Clases', 'Matemática, Programación, Química')
+          }
+        />
+        <Button
+          title="Actividades"
+          color="#9d174d"
+          onPress={() => Alert.alert('Actividades', 'Insumo1, Insumo2, Insumo3')}
+        />
+        <Button
+          title="Recordatorios"
+          color="#9d174d"
+          onPress={() =>
+            Alert.alert('Recordatorios', 'No hay recordatorios')
+          }
+        />
+      </View>
     </View>
   );
 }
@@ -54,7 +58,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: '#5c162e', 
-    padding: 20,
     gap: 16,
   },
   tarjeta: {
